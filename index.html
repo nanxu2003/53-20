@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARCTICSHARK GLOBAL TRADE PRIVATE LIMITED | Intelligent Digital Advertising & Marketing Specialists</title>
+    <meta name="description" content="ARCTICSHARK GLOBAL TRADE PRIVATE LIMITED - Specialising in digital advertising, brand marketing, and digital transformation. Based in the UK.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0B0F19',
+                            light: '#1F2937',
+                            primary: '#6366F1', // Indigo
+                            accent: '#EC4899', // Pink
+                            cyan: '#06B6D4'
+                        }
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to right bottom, rgba(11, 15, 25, 0.9), rgba(11, 15, 25, 0.7)), url('https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=1920')",
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0B0F19;
+            color: #F3F4F6;
+            overflow-x: hidden;
+        }
+        /* Hide scrollbar but preserve functionality */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0B0F19; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #374151; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6366F1; 
+        }
+        
+        .glass-nav {
+            background: rgba(11, 15, 25, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #6366F1, #EC4899, #06B6D4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            border-color: #6366F1;
+            box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.3);
+        }
+    </style>
+</head>
+<body class="antialiased font-sans selection:bg-brand-accent selection:text-white">
+
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-brand-primary to-brand-accent rounded-lg flex items-center justify-center text-white font-bold text-xl">S</div>
+                    <span class="font-bold text-xl tracking-wider">ARCTICSHARK GLOBAL TRADE<span class="text-brand-primary">.</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="hover:text-brand-primary transition px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                        <a href="#about" class="hover:text-brand-primary transition px-3 py-2 rounded-md text-sm font-medium">About</a>
+                        <a href="#services" class="hover:text-brand-primary transition px-3 py-2 rounded-md text-sm font-medium">Services</a>
+                        <a href="#portfolio" class="hover:text-brand-primary transition px-3 py-2 rounded-md text-sm font-medium">Case Studies</a>
+                        <a href="#contact" class="bg-brand-primary hover:bg-brand-accent transition text-white px-5 py-2 rounded-full text-sm font-bold shadow-lg shadow-brand-primary/30">Get In Touch</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative h-screen flex items-center justify-center bg-hero-pattern bg-cover bg-center bg-fixed bg-no-repeat">
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent"></div>
+        <div class="relative z-10 text-center max-w-5xl px-4">
+            <div data-aos="fade-down" class="inline-block px-4 py-1 mb-6 border border-brand-primary/50 rounded-full bg-brand-primary/10 backdrop-blur-md">
+                <span class="text-brand-cyan text-xs font-bold uppercase tracking-widest">Digital Future Agency · Est. UK 2025</span>
+            </div>
+            <h1 data-aos="fade-up" data-aos-delay="50" class="text-6xl md:text-8xl font-black mb-4 leading-tight text-gradient">
+                ARCTICSHARK GLOBAL TRADE PRIVATE LIMITED
+            </h1>
+            <h2 data-aos="fade-up" data-aos-delay="100" class="text-5xl md:text-7xl font-black mb-6 leading-tight">
+                Connecting Data & Audiences Through<br>
+                <span class="text-gradient">Intelligent Advertising</span>
+            </h2>
+            <p data-aos="fade-up" data-aos-delay="200" class="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto font-light">
+                ARCTICSHARK GLOBAL TRADE PRIVATE LIMITED empowers brands through precision data analytics and compelling creative content, building comprehensive traffic ecosystems where every click converts to value.
+            </p>
+            <div data-aos="fade-up" data-aos-delay="300" class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="px-8 py-4 bg-white text-brand-dark font-bold rounded-lg hover:bg-gray-100 transition shadow-[0_0_20px_rgba(255,255,255,0.3)]">
+                    Launch Your Project
+                </a>
+                <a href="#services" class="px-8 py-4 border border-white/20 text-white font-bold rounded-lg hover:bg-white/10 transition backdrop-blur-sm">
+                    Explore Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 border-b border-white/5 bg-brand-light/30">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-gray-500 text-xs font-bold tracking-widest uppercase mb-6">Trusted by Innovative Companies</p>
+            <div class="flex flex-wrap justify-center gap-8 md:gap-16 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                <i class="fab fa-google text-4xl"></i>
+                <i class="fab fa-meta text-4xl"></i>
+                <i class="fab fa-tiktok text-4xl"></i>
+                <i class="fab fa-linkedin text-4xl"></i>
+                <i class="fab fa-amazon text-4xl"></i>
+                <i class="fab fa-apple text-4xl"></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-brand-primary/10 rounded-full blur-3xl -z-10"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Not Just Advertising,<br><span class="text-brand-accent">Catalysts for Growth</span></h2>
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                    ARCTICSHARK GLOBAL TRADE PRIVATE LIMITED was founded during the digital economy's exponential growth. Based in the United Kingdom with a global outlook, we are a technology-driven advertising agency. We abandon traditional scattergun approaches in favour of big data targeting and tracking, ensuring every pound of your budget delivers maximum impact.
+                </p>
+                <p class="text-gray-400 mb-8 leading-relaxed">
+                    Our multidisciplinary team comprises seasoned media professionals, data analysts, and full-stack developers, delivering comprehensive solutions from brand strategy and visual design to traffic acquisition and conversion optimisation.
+                </p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-1 bg-brand-primary"></div>
+                    <span class="font-bold text-white">Founder's Message</span>
+                </div>
+            </div>
+            <div class="relative" data-aos="fade-left">
+                <img src="https://images.pexels.com/photos/3182765/pexels-photo-3182765.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Team meeting" class="rounded-xl shadow-2xl z-10 relative">
+                <div class="absolute -bottom-6 -left-6 bg-brand-light p-6 rounded-lg shadow-xl border border-white/10 z-20">
+                    <p class="text-3xl font-bold text-brand-primary">99%</p>
+                    <p class="text-sm text-gray-400">Client Satisfaction Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-brand-light/20 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div data-aos="zoom-in" data-aos-delay="0">
+                <div class="text-4xl font-black text-white mb-2">500+</div>
+                <div class="text-sm text-gray-400">Brands Served</div>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="100">
+                <div class="text-4xl font-black text-brand-primary mb-2">2B+</div>
+                <div class="text-sm text-gray-400">Cumulative Impressions</div>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="200">
+                <div class="text-4xl font-black text-brand-accent mb-2">24/7</div>
+                <div class="text-sm text-gray-400">Round-the-Clock Support</div>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="300">
+                <div class="text-4xl font-black text-brand-cyan mb-2">300%</div>
+                <div class="text-sm text-gray-400">Average ROI Increase</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="pt-24 pb-12 text-center">
+        <div class="max-w-3xl mx-auto px-4">
+            <span class="text-brand-primary font-bold tracking-wider uppercase">Our Expertise</span>
+            <h2 class="text-4xl font-bold mt-4 mb-6">Comprehensive Marketing Solutions</h2>
+            <p class="text-gray-400">Beyond advertising placement—we deliver complete closed-loop strategies from conception to execution.</p>
+        </div>
+    </section>
+
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right" class="order-2 md:order-1 relative">
+                <div class="absolute inset-0 bg-brand-primary/20 blur-2xl transform rotate-6"></div>
+                <img src="https://images.pexels.com/photos/7681091/pexels-photo-7681091.jpeg?auto=compress&cs=tinysrgb&w=800" class="relative rounded-lg shadow-lg border border-white/10 grayscale hover:grayscale-0 transition duration-500" alt="Strategy">
+            </div>
+            <div data-aos="fade-left" class="order-1 md:order-2 pl-0 md:pl-10">
+                <div class="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center mb-6 text-brand-primary">
+                    <i class="fas fa-chess-knight text-xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Brand Strategy & Development</h3>
+                <p class="text-gray-400 mb-6">Through comprehensive market research and competitor analysis, we define your brand's core positioning and value proposition. We don't just design logos—we architect your brand's place in consumers' minds.</p>
+                <ul class="space-y-3 text-gray-300">
+                    <li class="flex items-center"><i class="fas fa-check text-brand-primary mr-3"></i> Market positioning & competitive analysis</li>
+                    <li class="flex items-center"><i class="fas fa-check text-brand-primary mr-3"></i> Brand visual identity systems (VI)</li>
+                    <li class="flex items-center"><i class="fas fa-check text-brand-primary mr-3"></i> Annual marketing strategy planning</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 bg-brand-light/10">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right" class="pr-0 md:pr-10">
+                <div class="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center mb-6 text-brand-accent">
+                    <i class="fas fa-bullseye text-xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Precision Advertising Campaigns</h3>
+                <p class="text-gray-400 mb-6">Leveraging big data algorithms for targeted campaigns across Google, Meta, TikTok, LinkedIn, and Bing. Real-time monitoring with dynamic bid optimisation for maximum efficiency.</p>
+                <ul class="space-y-3 text-gray-300">
+                    <li class="flex items-center"><i class="fas fa-check text-brand-accent mr-3"></i> Social media feed advertising optimisation</li>
+                    <li class="flex items-center"><i class="fas fa-check text-brand-accent mr-3"></i> Search engine marketing (SEM/PPC)</li>
+                    <li class="flex items-center"><i class="fas fa-check text-brand-accent mr-3"></i> Advanced audience profiling & targeting</li>
+                </ul>
+            </div>
+            <div data-aos="fade-left" class="relative">
+                <div class="absolute inset-0 bg-brand-accent/20 blur-2xl transform -rotate-6"></div>
+                <img src="https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800" class="relative rounded-lg shadow-lg border border-white/10 grayscale hover:grayscale-0 transition duration-500" alt="Analytics">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right" class="order-2 md:order-1 relative">
+                <div class="absolute inset-0 bg-brand-cyan/20 blur-2xl transform rotate-3"></div>
+                <img src="https://images.pexels.com/photos/257904/pexels-photo-257904.jpeg?auto=compress&cs=tinysrgb&w=800" class="relative rounded-lg shadow-lg border border-white/10 grayscale hover:grayscale-0 transition duration-500" alt="Content">
+            </div>
+            <div data-aos="fade-left" class="order-1 md:order-2 pl-0 md:pl-10">
+                <div class="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center mb-6 text-brand-cyan">
+                    <i class="fas fa-pen-nib text-xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Creative Content Production</h3>
+                <p class="text-gray-400 mb-6">Exceptional content is essential for user retention. Our professional copywriting, design, and video production teams create high-converting commercial content that resonates with your audience.</p>
+                <ul class="space-y-3 text-gray-300">
+                    <li class="flex items-center"><i class="fas fa-check text-brand-cyan mr-3"></i> Short-form video production & editing</li>
+                    <li class="flex items-center"><i class="fas fa-check text-brand-cyan mr-3"></i> Commercial graphic design & branding</li>
+                    <li class="flex items-center"><i class="fas fa-check text-brand-cyan mr-3"></i> Blog posts & sponsored article creation</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-brand-light/30 p-8 rounded-xl card-hover" data-aos="fade-up" data-aos-delay="0">
+                    <i class="fas fa-mobile-alt text-3xl text-brand-primary mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Mobile Development</h4>
+                    <p class="text-gray-400 text-sm">High-converting landing pages, progressive web apps, and microsite development to build your owned marketing channels.</p>
+                </div>
+                <div class="bg-brand-light/30 p-8 rounded-xl card-hover" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-search text-3xl text-brand-accent mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">SEO Optimisation</h4>
+                    <p class="text-gray-400 text-sm">Improving organic search rankings to acquire sustainable, long-term traffic without ongoing advertising expenditure.</p>
+                </div>
+                <div class="bg-brand-light/30 p-8 rounded-xl card-hover" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-chart-line text-3xl text-brand-cyan mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Reputation Management</h4>
+                    <p class="text-gray-400 text-sm">24/7 comprehensive brand monitoring across all digital channels, maintaining positive corporate image and rapid crisis response.</p>
+                </div>
+                <div class="bg-brand-light/30 p-8 rounded-xl card-hover" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-robot text-3xl text-brand-primary mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">AI-Powered Marketing</h4>
+                    <p class="text-gray-400 text-sm">Implementing machine learning algorithms for predictive analytics, automated campaign optimisation, and personalised customer journeys.</p>
+                </div>
+                <div class="bg-brand-light/30 p-8 rounded-xl card-hover" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fas fa-chart-pie text-3xl text-brand-accent mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Analytics & Reporting</h4>
+                    <p class="text-gray-400 text-sm">Comprehensive business intelligence dashboards with actionable insights, attribution modelling, and ROI measurement.</p>
+                </div>
+                <div class="bg-brand-light/30 p-8 rounded-xl card-hover" data-aos="fade-up" data-aos-delay="500">
+                    <i class="fas fa-users text-3xl text-brand-cyan mb-4"></i>
+                    <h4 class="text-xl font-bold mb-2">Influencer Partnerships</h4>
+                    <p class="text-gray-400 text-sm">Strategic influencer identification, campaign coordination, and performance tracking for authentic brand advocacy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-brand-light/20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold">Four Steps to Growth</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                <div class="hidden md:block absolute top-8 left-0 w-full h-0.5 bg-gray-700 -z-10"></div>
+                
+                <div class="text-center" data-aos="fade-up" data-aos-delay="0">
+                    <div class="w-16 h-16 mx-auto bg-brand-dark border-2 border-brand-primary rounded-full flex items-center justify-center text-xl font-bold mb-6">01</div>
+                    <h4 class="text-lg font-bold mb-2">Discovery & Briefing</h4>
+                    <p class="text-gray-400 text-sm">Understanding your business objectives and challenges</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 mx-auto bg-brand-dark border-2 border-brand-primary rounded-full flex items-center justify-center text-xl font-bold mb-6">02</div>
+                    <h4 class="text-lg font-bold mb-2">Strategic Planning</h4>
+                    <p class="text-gray-400 text-sm">Developing bespoke marketing solutions</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 mx-auto bg-brand-dark border-2 border-brand-primary rounded-full flex items-center justify-center text-xl font-bold mb-6">03</div>
+                    <h4 class="text-lg font-bold mb-2">Campaign Execution</h4>
+                    <p class="text-gray-400 text-sm">Precision implementation and creative deployment</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 mx-auto bg-brand-dark border-2 border-brand-primary rounded-full flex items-center justify-center text-xl font-bold mb-6">04</div>
+                    <h4 class="text-lg font-bold mb-2">Review & Optimise</h4>
+                    <p class="text-gray-400 text-sm">Data-driven analysis and continuous improvement</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-24">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <span class="text-brand-primary font-bold uppercase">Case Studies</span>
+                    <h2 class="text-3xl font-bold mt-2">Featured Success Stories</h2>
+                </div>
+                <a href="#" class="text-sm text-gray-400 hover:text-white transition hidden md:block">View More <i class="fas fa-arrow-right ml-1"></i></a>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group relative overflow-hidden rounded-xl aspect-[4/3]" data-aos="fade-up">
+                    <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=800" class="w-full h-full object-cover transition transform duration-700 group-hover:scale-110" alt="Case 1">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-primary text-xs font-bold uppercase">E-Commerce</span>
+                        <h3 class="text-xl font-bold">British Heritage Brand Campaign</h3>
+                        <p class="text-gray-300 text-sm mt-2">Achieved 1:8 ROI, generating £10M+ in Black Friday sales</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl aspect-[4/3]" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=800" class="w-full h-full object-cover transition transform duration-700 group-hover:scale-110" alt="Case 2">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-accent text-xs font-bold uppercase">Local Services</span>
+                        <h3 class="text-xl font-bold">Restaurant Chain Foot Traffic</h3>
+                        <p class="text-gray-300 text-sm mt-2">500K+ local impressions, 45% increase in redemption rates</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-xl aspect-[4/3]" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=800" class="w-full h-full object-cover transition transform duration-700 group-hover:scale-110" alt="Case 3">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-brand-cyan text-xs font-bold uppercase">Professional Education</span>
+                        <h3 class="text-xl font-bold">EdTech Lead Generation</h3>
+                        <p class="text-gray-300 text-sm mt-2">Reduced cost per lead by 30%, improved qualification rates</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gradient-to-br from-brand-light/30 to-brand-dark">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <i class="fas fa-quote-left text-4xl text-white/10 mb-8"></i>
+            <h3 class="text-2xl md:text-3xl font-light italic leading-relaxed mb-8">
+                "ARCTICSHARK GLOBAL TRADE PRIVATE LIMITED delivered far beyond advertising services—they became true strategic partners. Their data acumen and market洞察力 enabled us to outperform competitors in an increasingly challenging marketplace."
+            </h3>
+            <div class="flex items-center justify-center gap-4">
+                <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=200" class="w-12 h-12 rounded-full object-cover border-2 border-brand-primary" alt="Client">
+                <div class="text-left">
+                    <p class="font-bold text-white">Victoria Sterling</p>
+                    <p class="text-xs text-brand-primary">Marketing Director, Leading FMCG Brand</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-16">
+            <div>
+                <h2 class="text-3xl font-bold mb-8">Technology-Driven, Creativity-Empowered</h2>
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 bg-brand-primary/20 rounded-lg flex items-center justify-center text-brand-primary flex-shrink-0">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">AI-Powered Analytics</h4>
+                            <p class="text-gray-400 text-sm">Implementing cutting-edge AI tools for copywriting assistance and predictive data modelling.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 bg-brand-accent/20 rounded-lg flex items-center justify-center text-brand-accent flex-shrink-0">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Complete Transparency</h4>
+                            <p class="text-gray-400 text-sm">Full dashboard access for clients—every pound of budget allocation is completely visible.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-12 h-12 bg-brand-cyan/20 rounded-lg flex items-center justify-center text-brand-cyan flex-shrink-0">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Rapid Delivery</h4>
+                            <p class="text-gray-400 text-sm">Matured SOP processes ensuring projects launch on schedule without compromising quality.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative h-80 md:h-auto bg-gray-800 rounded-xl overflow-hidden border border-white/10">
+                <div class="absolute top-0 left-0 w-full h-8 bg-gray-900 flex items-center px-4 gap-2">
+                    <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                    <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                    <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                </div>
+                <div class="p-6 pt-12 font-mono text-sm text-green-400">
+                    <p>> Initiating Marketing Protocol...</p>
+                    <p class="mt-2">> Analyzing Target Audience [=============] 100%</p>
+                    <p class="mt-2">> Optimizing Conversion Rate...</p>
+                    <p class="mt-2 text-blue-400">const strategy = {</p>
+                    <p class="pl-4 text-white">platform: 'All-Media',</p>
+                    <p class="pl-4 text-white">budget: 'Optimised',</p>
+                    <p class="pl-4 text-white">result: 'Growth'</p>
+                    <p class="text-blue-400">};</p>
+                    <p class="mt-2">> <span class="animate-pulse">_</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-brand-light/10">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-10">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <div class="bg-brand-light/30 rounded-lg overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center focus:outline-none" onclick="this.nextElementSibling.classList.toggle('hidden');">
+                        We have a limited budget—is digital advertising still viable for us?
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </button>
+                    <div class="px-6 py-4 text-gray-400 text-sm border-t border-white/5">
+                        Absolutely. Digital advertising offers flexible entry points. We can create precision localised campaigns or long-t keyword search strategies tailored to any budget—ensuring even modest investments attract high-quality leads.
+                    </div>
+                </div>
+                <div class="bg-brand-light/30 rounded-lg overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center focus:outline-none" onclick="this.nextElementSibling.classList.toggle('hidden');">
+                        How long does the typical onboarding process take?
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </button>
+                    <div class="px-6 py-4 text-gray-400 text-sm border-t border-white/5 hidden">
+                        From initial briefing to campaign launch typically requires 3-7 working days. This encompasses account setup, creative production, landing page development, and strategic configuration.
+                    </div>
+                </div>
+                <div class="bg-brand-light/30 rounded-lg overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center focus:outline-none" onclick="this.nextElementSibling.classList.toggle('hidden');">
+                        Do you provide creative asset production services?
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </button>
+                    <div class="px-6 py-4 text-gray-400 text-sm border-t border-white/5 hidden">
+                        Yes, we offer comprehensive creative services including graphic design, video scripting, production, and editing. High-quality creative assets are fundamental to achieving strong click-through rates.
+                    </div>
+                </div>
+                <div class="bg-brand-light/30 rounded-lg overflow-hidden">
+                    <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center focus:outline-none" onclick="this.nextElementSibling.classList.toggle('hidden');">
+                        Which industries do you specialise in?
+                        <i class="fas fa-chevron-down text-sm text-gray-400"></i>
+                    </button>
+                    <div class="px-6 py-4 text-gray-400 text-sm border-t border-white/5 hidden">
+                        We work across diverse sectors including e-commerce, professional services, education, healthcare, hospitality, and technology. Our adaptable methodologies ensure relevance across industries.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-10">Industry Insights</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <article class="bg-brand-light/20 rounded-lg overflow-hidden group cursor-pointer">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="News">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-brand-primary font-bold">12 May 2025</span>
+                        <h4 class="text-lg font-bold mt-2 mb-3 group-hover:text-brand-primary transition">The Future of Social Commerce: Content is King</h4>
+                        <p class="text-gray-400 text-sm line-clamp-2">As advertising saturation increases, how can premium content strategies drive sustainable growth...</p>
+                    </div>
+                </article>
+                <article class="bg-brand-light/20 rounded-lg overflow-hidden group cursor-pointer">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.pexels.com/photos/669615/pexels-photo-669615.jpeg?auto=compress&cs=tinysrgb&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="News">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-brand-primary font-bold">10 May 2025</span>
+                        <h4 class="text-lg font-bold mt-2 mb-3 group-hover:text-brand-primary transition">Digital Transformation for UK High Street Businesses</h4>
+                        <p class="text-gray-400 text-sm line-clamp-2">How traditional retailers can leverage social media and local SEO to attract online traffic...</p>
+                    </div>
+                </article>
+                <article class="bg-brand-light/20 rounded-lg overflow-hidden group cursor-pointer">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" alt="News">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-brand-primary font-bold">08 May 2025</span>
+                        <h4 class="text-lg font-bold mt-2 mb-3 group-hover:text-brand-primary transition">Building Sustainable Email Marketing Programmes</h4>
+                        <p class="text-gray-400 text-sm line-clamp-2">Converting social media audiences into owned email lists for long-term engagement...</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="bg-gradient-to-r from-brand-primary to-brand-accent rounded-2xl p-10 md:p-16 text-center shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-20"></div>
+                <h2 class="text-3xl md:text-4xl font-black text-white mb-6 relative z-10">Ready to Accelerate Your Brand Growth?</h2>
+                <p class="text-white/90 text-lg mb-8 max-w-2xl mx-auto relative z-10">Contact us today for a complimentary brand audit and bespoke marketing strategy consultation.</p>
+                <a href="#contact" class="inline-block bg-white text-brand-primary font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition transform hover:-translate-y-1 relative z-10">
+                    Schedule Your Free Consultation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-brand-light/10">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-16">
+            <div data-aos="fade-right">
+                <span class="text-brand-primary font-bold uppercase tracking-wider">Get In Touch</span>
+                <h2 class="text-4xl font-bold mt-2 mb-8">Contact Us</h2>
+                <p class="text-gray-400 mb-10">Whether you're enquiring about our services or interested in joining our team, we welcome your message.</p>
+                
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center text-brand-primary shrink-0">
+                            <i class="fas fa-map-marker-alt text-xl"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-lg font-bold text-white">Office Address</h5>
+                            <p class="text-gray-400 text-sm mt-1">A-215-p No-6 G/f, Chawala Complex, New Delhi, 6310748763</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center text-brand-primary shrink-0">
+                            <i class="fas fa-envelope text-xl"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-lg font-bold text-white">Email</h5>
+                            <p class="text-gray-400 text-sm mt-1">contact@arcticsharkglobaltrade.bond</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-white/5 rounded-full flex items-center justify-center text-brand-primary shrink-0">
+                            <i class="fas fa-phone-alt text-xl"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-lg font-bold text-white">Telephone</h5>
+                            <p class="text-gray-400 text-sm mt-1"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-10 h-48 w-full bg-gray-800 rounded-lg border border-white/5 flex items-center justify-center overflow-hidden relative">
+                    <div class="absolute inset-0 opacity-50 bg-[url('https://upload.wikimedia.org/wikipedia/commons/e/ec/World_map_blank_without_borders.svg')] bg-cover bg-center grayscale"></div>
+                    <div class="z-10 bg-brand-primary w-4 h-4 rounded-full animate-ping absolute"></div>
+                    <div class="z-10 bg-brand-primary w-4 h-4 rounded-full absolute"></div>
+                </div>
+            </div>
+
+            <form class="bg-brand-light/30 p-8 md:p-10 rounded-2xl border border-white/5" data-aos="fade-left">
+                <h3 class="text-2xl font-bold mb-6">Send Us a Message</h3>
+                <div class="grid grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-2">Name</label>
+                        <input type="text" class="w-full bg-brand-dark/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-primary transition" placeholder="Your name">
+                    </div>
+                    <div>
+                        <label class="block text-sm text-gray-400 mb-2">Phone</label>
+                        <input type="tel" class="w-full bg-brand-dark/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-primary transition" placeholder="Contact number">
+                    </div>
+                </div>
+                <div class="mb-6">
+                    <label class="block text-sm text-gray-400 mb-2">Email</label>
+                    <input type="email" class="w-full bg-brand-dark/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-primary transition" placeholder="name@example.com">
+                </div>
+                <div class="mb-6">
+                    <label class="block text-sm text-gray-400 mb-2">Your Enquiry</label>
+                    <textarea rows="4" class="w-full bg-brand-dark/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-primary transition" placeholder="Please describe your requirements..."></textarea>
+                </div>
+                <button type="button" class="w-full bg-brand-primary hover:bg-brand-primary/90 text-white font-bold py-4 rounded-lg transition shadow-lg">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark border-t border-white/5 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-12 mb-12">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-2 mb-6">
+                     <div class="w-8 h-8 bg-gradient-to-br from-brand-primary to-brand-accent rounded flex items-center justify-center text-white font-bold">S</div>
+                    <span class="font-bold text-lg">ARCTICSHARK GLOBAL TRADE PRIVATE LIMITED</span>
+                </div>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Dedicated to digital advertising excellence, creating lasting value through technology and creative innovation.
+                </p>
+                <div class="flex gap-4 mt-6">
+                    <a href="#" class="w-8 h-8 rounded bg-white/5 flex items-center justify-center hover:bg-brand-primary transition" aria-label="Facebook"><i class="fab fa-facebook-f text-white"></i></a>
+                    <a href="#" class="w-8 h-8 rounded bg-white/5 flex items-center justify-center hover:bg-brand-primary transition" aria-label="Twitter"><i class="fab fa-twitter text-white"></i></a>
+                    <a href="#" class="w-8 h-8 rounded bg-white/5 flex items-center justify-center hover:bg-brand-primary transition" aria-label="LinkedIn"><i class="fab fa-linkedin-in text-white"></i></a>
+                    <a href="#" class="w-8 h-8 rounded bg-white/5 flex items-center justify-center hover:bg-brand-primary transition" aria-label="Instagram"><i class="fab fa-instagram text-white"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6">Our Services</h4>
+                <ul class="space-y-3 text-sm text-gray-500">
+                    <li><a href="#" class="hover:text-brand-primary transition">Brand Strategy</a></li>
+                    <li><a href="#" class="hover:text-brand-primary transition">Paid Advertising</a></li>
+                    <li><a href="#" class="hover:text-brand-primary transition">Social Media Management</a></li>
+                    <li><a href="#" class="hover:text-brand-primary transition">SEO & SEM</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6">Company</h4>
+                <ul class="space-y-3 text-sm text-gray-500">
+                    <li><a href="#" class="hover:text-brand-primary transition">About Us</a></li>
+                    <li><a href="#" class="hover:text-brand-primary transition">Our Team</a></li>
+                    <li><a href="#" class="hover:text-brand-primary transition">Careers</a></li>
+                    <li><a href="#" class="hover:text-brand-primary transition">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6">Stay Updated</h4>
+                <p class="text-gray-500 text-sm mb-4">Subscribe to our newsletter for the latest marketing insights.</p>
+                <div class="flex">
+                    <input type="text" placeholder="Your email" class="bg-white/5 border border-white/10 rounded-l px-4 py-2 text-sm w-full focus:outline-none">
+                    <button class="bg-brand-primary px-4 py-2 rounded-r text-sm font-bold hover:bg-brand-primary/90">GO</button>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 border-t border-white/5 pt-8 text-center md:text-left flex flex-col md:flex-row justify-between items-center text-xs text-gray-600">
+            <p>&copy; 2025 ARCTICSHARK GLOBAL TRADE PRIVATE LIMITED All Rights Reserved.</p>
+            <p class="mt-2 md:mt-0">Designed with <i class="fas fa-heart text-red-500 mx-1"></i> by ARCTICSHARK GLOBAL TRADE.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100,
+        });
+
+        // Sticky Navbar effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-lg');
+                navbar.style.background = 'rgba(11, 15, 25, 0.95)';
+            } else {
+                navbar.classList.remove('shadow-lg');
+                navbar.style.background = 'rgba(11, 15, 25, 0.85)';
+            }
+        });
+    </script>
+</body>
+</html>
